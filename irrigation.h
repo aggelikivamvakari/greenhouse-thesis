@@ -5,8 +5,7 @@
 #include "thingSpeakMssg.h"
 #include "blynkMssg.h"
 
-#define WATER_PUMP_ANALOG_THRESHOLD  3000 
-#define WATER_PUMP_TIMER_TURNON 16000 //16sec
+#define WATER_PUMP_ANALOG_THRESHOLD  1438 //soil moisture sensor
 
 extern float waterDistance;
 extern int soilValue;

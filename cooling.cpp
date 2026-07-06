@@ -15,7 +15,7 @@ int select_Summer_Winter = 0;
 
 bool seasonFan_Running = false;
 unsigned long summerFanStartTime = 0;
-const unsigned long summerFanDuration = 1000;
+const unsigned long summerFanDuration = 1000;   //1 second
 unsigned long winterFanStartTime = 0;
 const unsigned long winterFanDuration = 30UL * 60UL * 1000UL; //30 minutes
 

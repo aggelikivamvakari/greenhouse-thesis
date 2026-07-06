@@ -7,7 +7,7 @@ int lastBtn_Irrigation_State = HIGH;
 unsigned long lastDebounce_Irrigation = 0;
 bool autoIrrigationRunning = false;
 unsigned long autoIrrigationStartTime = 0;
-const unsigned long autoIrrigationDuration = 18000;
+const unsigned long autoIrrigationDuration = 16000;   //16 seconds water pump on in auto mode
 
 
 void checkBtn_Irrigation_5() {
